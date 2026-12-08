@@ -13,10 +13,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-
       - uses: Sagargupta16/github-stats-card-action@v1
 
-      - name: Commit the card if it changed
+      - name: Commit the card if it changed (dark theme)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
