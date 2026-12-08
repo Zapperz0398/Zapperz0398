@@ -13,13 +13,30 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: Sagargupta16/github-stats-card-action@v1
 
-      - name: Commit the card if it changed (dark theme)
+      - uses: Sagargupta16/github-stats-card-action@v1
+        with:
+          theme: dark
+          output: assets/github-stats.svg
+      - uses: Sagargupta16/github-stats-card-action@v1
+        with:
+          theme: light
+          output: assets/github-stats-light.svg
+      - uses: Sagargupta16/github-stats-card-action@v1
+        with:
+          layout: compact
+          output: assets/github-stats-compact.svg
+      - uses: Sagargupta16/github-stats-card-action@v1
+        with:
+          theme: light
+          layout: compact
+          output: assets/github-stats-compact-light.svg
+
+      - name: Commit the card if it changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/github-stats.svg
+          git add assets/
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh github stats card"
             git push
