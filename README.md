@@ -69,13 +69,10 @@
 <h2 align="center">📊 Stats</h2>
 
 <div align="center">
-  <p>
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=Zapperz0398&date_format=j%20M%5B%20Y%5D" alt="zapperz0398-streak_card" width="400" height="160"/>
-  </p>
-  <p>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=zapperz0398&show_icons=true&locale=en&layout=compact" alt="zapperz0398-top_langs" width="400" height="160"/>
-  </p>
-  <p>
-    <img src="https://github-readme-stats.vercel.app/api?username=zapperz0398&show_icons=true&hide_title=false" alt="zapperz0398-stats" width="400" height="160"/>
-  </p>
+  <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/github-stats-compact-light.svg">
+  <source media="(max-width: 600px)" srcset="assets/github-stats-compact.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/github-stats-light.svg">
+  <img src="assets/github-stats.svg" alt="GitHub stats" width="100%">
+</picture>
 </div>
