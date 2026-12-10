@@ -32,7 +32,7 @@
     <a href="https://stackoverflow.com/users/16986299" target="_blank">
       <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="stackoverflow" height="28" width="45" />
     </a>
-    <a href="https://www.reddit.com/user/Zapperz0398="_blank">
+    <a href="https://www.reddit.com/user/Zapperz0398" target="_blank">
       <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/reddit.svg" alt="reddit" height="28" width="30" />
     </a>
     <a href="https://medium.com/@Zapperz0398="_blank">
